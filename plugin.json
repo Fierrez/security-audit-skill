@@ -1,0 +1,6 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "security-audit-kit",
+  "version": "1.0.0",
+  "description": "Read-only security and privacy audit skill for any codebase: vulnerabilities, leaked secrets, dependency risk with production reachability, authorization flaws, and user-data flow. Reports in the user's own language."
+}

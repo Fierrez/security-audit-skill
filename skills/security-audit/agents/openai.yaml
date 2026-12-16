@@ -1,0 +1,6 @@
+interface:
+  display_name: "Security and Privacy Audit"
+  short_description: "Read-only security and privacy audit of a codebase"
+  default_prompt: "Run a security and privacy audit on this repository."
+policy:
+  allow_implicit_invocation: true

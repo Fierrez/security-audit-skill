@@ -1,0 +1,34 @@
+{
+  "name": "security-audit-kit",
+  "version": "1.0.0",
+  "description": "Read-only security and privacy audit skill for any codebase: vulnerabilities, leaked secrets, dependency risk with production reachability, authorization flaws, and user-data flow. Reports in the user's own language.",
+  "author": {
+    "name": "Fierrez",
+    "url": "https://github.com/Fierrez"
+  },
+  "license": "MIT",
+  "keywords": ["security", "privacy", "audit", "vulnerability", "secrets", "owasp", "appsec"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Security Audit Kit",
+    "shortDescription": "Security and privacy audits",
+    "longDescription": "Performs a read-only security and privacy audit of a project folder or repository in any programming language. It discovers the stack, scans for leaked secrets (always redacted), triages dependency advisories by production reachability, reviews authentication, authorization (IDOR/BOLA), injection, API, file-upload, configuration and infrastructure risks, and traces where user data and AI prompts are stored, logged, exposed or sent to third parties. Every finding carries severity, confidence, exploitability and production exposure, and the report states what was not analyzed. Reports are written in the language the user writes in.",
+    "developerName": "Fierrez",
+    "category": "Security",
+    "capabilities": [
+      "Secrets and credential exposure review (values always redacted)",
+      "Dependency CVE triage with production reachability",
+      "Authentication and authorization (IDOR/BOLA) review",
+      "Injection, SSRF and file-upload review",
+      "User-data privacy and data-flow tracing",
+      "AI/LLM privacy and prompt-injection review",
+      "Git history secret scan",
+      "Reports in the user's own language"
+    ],
+    "defaultPrompt": [
+      "Run a security and privacy audit on this repository.",
+      "Triage this npm audit output: what matters in production?",
+      "Trace where user data goes, including any AI providers."
+    ]
+  }
+}

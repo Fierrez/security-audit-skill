@@ -1,0 +1,11 @@
+{
+  "name": "security-audit-kit",
+  "version": "1.0.0",
+  "description": "Read-only security and privacy audit skill for any codebase: vulnerabilities, leaked secrets, dependency risk with production reachability, authorization flaws, and user-data flow. Reports in the user's own language.",
+  "author": {
+    "name": "Fierrez",
+    "url": "https://github.com/Fierrez"
+  },
+  "license": "MIT",
+  "keywords": ["security", "privacy", "audit", "vulnerability", "secrets", "owasp", "appsec"]
+}
